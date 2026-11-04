@@ -36,8 +36,6 @@ All three projects are built on **open, public data**, so every result is fully 
 
 # ‣ 1. Gender Equality KPIs Project
 
-**⬇ Power BI file:** [Dashboard_Gender_Equality.pbix](Project_1_Gender_Equality_SR.pbix)
-
 ## Context
 Analysis of gender equality in the workplace across the 27 EU member states, based on open data from Eurostat's Sustainable Development Goals dataset (https://ec.europa.eu/eurostat/web/sdi/database). The project covers the full data pipeline: extracting and cleaning the data in Power Query, star schema modeling (one fact table, three dimensions) and building an interactive Power BI dashboard based on several custom KPIs of gender equality.
 
@@ -75,8 +73,6 @@ Star Schema composed of :
 ![Salary](Pr1_7.png)
 
 # ‣ 2. Paris Real Estate & Urban Sustainability
-
-**⬇ Power BI file:** [Dashboard_Paris_Sustainability.pbix](Project_2_Paris_Sustainability_SR.pbix)
 
 ## Context
 Analysis of the Paris housing market through the lens of urban sustainability, aimed at locating areas that combine investment potential with sustainable living across the city's arrondissements and neighbourhoods. 
